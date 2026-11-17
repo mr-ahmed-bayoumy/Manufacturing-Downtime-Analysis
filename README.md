@@ -6,9 +6,9 @@
 
 - Manufacturing downtime directly affects production efficiency, operational costs, and production planning.
 
-- This project aims to analyze manufacturing line productivity, identify the major causes of downtime, evaluate production performance, and develop forecasting models to support data-driven operational decisions.
+- This project aims to analyze manufacturing line productivity, identify the major causes of downtime, evaluate production performance to support data-driven operational decisions.
 
-- Using SQL, Python, Machine Learning, and PowerBI, the team will transform raw manufacturing data into actionable insights and develop a data-driven approach to estimating next-day downtime and planning production batches.
+- Using SQL, Python, and PowerBI, the team will transform raw manufacturing data into actionable insights and develop a data-driven approach to estimating next-day downtime and planning production batches.
 
 ---
 
@@ -18,8 +18,6 @@
 - Evaluate production efficiency across products, batches, operators, and operating days.
 - Compare actual production duration against minimum required batch time.
 - Investigate operational patterns associated with increased downtime.
-- Forecast downtime for the next operating day.
-- Estimate the number of batches that can be produced based on available operating time and predicted downtime.
 - Develop an interactive Power BI dashboard to support operational decision-making.
 
 --- 
@@ -79,26 +77,7 @@ Tools: SQL, Python, Pandas, Matplotlib
 
 ---
 
-Week 3 — Downtime Forecasting & Production Planning
-
-- Analyze historical downtime patterns and production trends.
-- Develop and evaluate suitable forecasting approaches.
-- Estimate downtime for the next operating day.
-- Estimate feasible production batch counts using predicted downtime and product-specific production times.
-- Evaluate model performance and document forecasting limitations.
-
-Tools: Python, Pandas, Scikit-learn, Matplotlib
-
-### Deliverables:
-
-- Forecasting models and evaluation results.
-- Forecast visualization plots.
-- Next-day downtime estimates.
-- Production planning estimates.
-
----
-
-Week 4 — Power BI Dashboard & Final Presentation
+Week 3 — Power BI Dashboard & Final Presentation
 
 - Develop an interactive Power BI dashboard.
 - Present production performance and downtime KPIs.
