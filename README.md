@@ -1,4 +1,4 @@
-# Manufacturing Downtime Analysis & Forecasting
+# Manufacturing Downtime Analysis
 
 ### DEPI Final Project — Team 3
 
