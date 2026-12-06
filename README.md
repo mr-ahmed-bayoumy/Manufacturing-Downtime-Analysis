@@ -148,6 +148,10 @@ This project is being developed as part of the DEPI Professional Data Analyst tr
 
 Thanks to the DEPI (Digital Egypt Pioneers Initiative) and our project supervisor, Eng. Mahmoud Emad, for supporting the project as part of the data analytics learning journey.
 
+## 📂 Link & External Resources
+
+https://drive.google.com/drive/folders/1ztvcSIlySFeJOzBiOFbFidChjz5oyVTz?usp=drive_link
+
 ## 📂 Project Files & Repository Structure
 
 ```text
@@ -160,3 +164,5 @@ Manufacturing-Downtime-Analysis/
 ├── 05_Presentation_Report/     # Final PowerPoint slides & executive report (PDF)
 ├── images/                     # Project screenshots displayed in README
 └── README.md                   # Project documentation
+
+
